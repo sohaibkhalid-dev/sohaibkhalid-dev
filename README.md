@@ -9,7 +9,7 @@
 - 🌐 Experienced in **React.js, Next.js, JavaScript/TypeScript**  
 - 🛍️ Built **white-labeled apps** integrated with Shopify, Magento, WordPress & PrestaShop  
 - 🤝 Open to collaborating on **mobile, SaaS, and AI-driven products**  
-- 📫 Reach me at: [LinkedIn](https://linkedin.com/in/sohaib-khalid) | [Portfolio](http://sohaibkhalid.xyz)  
+- 📫 Reach me at: [LinkedIn](https://linkedin.com/in/sohaib-khalid) | [Portfolio](https://sohaibkhalid.vercel.app)  
 
 ## 🚀 Featured Projects
 - **Hyundai Click To Buy (Wallan Group, KSA)** – Explore, customize & purchase Hyundai cars online  
@@ -27,7 +27,7 @@
 
 ## 🌎 Connect With Me
 - LinkedIn: [linkedin.com/in/sohaib-khalid](https://linkedin.com/in/sohaib-khalid)  
-- Portfolio: [sohaibkhalid.xyz](http://sohaibkhalid.xyz)  
+- Portfolio: [sohaibkhalid.xyz](https://sohaibkhalid.vercel.app)  
 - Email: **msohaibkhalid@outlook.com**
 
 ---
